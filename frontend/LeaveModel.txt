@@ -1,0 +1,94 @@
+
+  //import { DataTypes } from 'sequelize';
+
+//export default (sequelize) => {
+//  const Leave = sequelize.define('Leave', {
+  //  LeaveID: {
+   //   type: DataTypes.INTEGER,
+    //  primaryKey: true,
+     // autoIncrement: true, // Let Sequelize handle LeaveID as an increment
+   // },
+  //  EmployeeId: {
+    //  type: DataTypes.STRING(10),
+    //  allowNull: true,
+   // },
+    //EmpNo: {
+    //  type: DataTypes.STRING(10),
+    //},
+  //  EmpStatus: {
+    //  type: DataTypes.ENUM('Regular', 'Contract', 'Daily Wage'),
+   // },
+   // EmployeeName: {
+   //   type: DataTypes.STRING(100),
+   // },
+   // Designation: {
+     // type: DataTypes.STRING(100),
+   // },
+  //  Department: {
+   //   type: DataTypes.ENUM('Admin', 'Operation', 'Finance', 'Events', 'IT', 'Transport', 'P & D'),
+   // },
+   // LeaveType: {
+   //   type: DataTypes.ENUM('Casual', 'Medical', 'Earned', 'Maternity', 'Paternity'),
+   // },
+  //  NoOfDaysRequired: {
+  //    type: DataTypes.INTEGER,
+  //  },
+  //  DateOfLeaveFrom: {
+  //    type: DataTypes.DATEONLY,
+  //  },
+  //  DateOfLeaveTo: {
+  //    type: DataTypes.DATEONLY,
+  //  },
+  //  LeavePurpose: {
+  //    type: DataTypes.TEXT,
+  //  },
+  //  DateOfApplied: {
+  //    type: DataTypes.DATEONLY,
+  //  },
+  //  LeaveRecommended: {
+  //    type: DataTypes.STRING(100),
+  //  },
+  //  AvailedLeaveML: {
+  ///    type: DataTypes.INTEGER,
+  //    defaultValue: 0,
+  //  },
+    AvailedLeaveCL: {
+      type: DataTypes.INTEGER,
+      defaultValue: 0,
+    },
+    AvailedBalancedOfML: {
+      type: DataTypes.INTEGER,
+      defaultValue: 0,
+    },
+    AvailedBalancedOfCL: {
+      type: DataTypes.INTEGER,
+      defaultValue: 0,
+    },
+    LeaveStatus: {
+      type: DataTypes.ENUM('Pending', 'Approved', 'Rejected'),
+      defaultValue: 'Pending',
+    },
+    ApprovalByMD: {
+      type: DataTypes.ENUM('Yes', 'No'),
+      defaultValue: 'No',
+    },
+    ImmediateOfficer: {
+      type: DataTypes.STRING(100),
+    },
+    GeneralManager: {
+      type: DataTypes.ENUM('Admin', 'Finance', 'Operation'),
+    },
+    createdAt: {
+      type: DataTypes.DATE,
+      defaultValue: DataTypes.NOW,
+    },
+    updatedAt: {
+      type: DataTypes.DATE,
+      defaultValue: DataTypes.NOW,
+    },
+  }, {
+    timestamps: true,
+  });
+
+  return Leave;
+};
